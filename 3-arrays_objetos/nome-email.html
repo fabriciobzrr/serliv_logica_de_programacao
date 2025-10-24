@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arrays e Objetos</title>
+  </head>
+  <body>
+    <ul id="lista">
+      <!-- <li>Fred: fred@fred.com</li>
+      <li>Azazzel: azazzel@fred.com</li> -->
+    </ul>
+
+    <script>
+      const pessoa = [
+        { nome: "Fred", email: "fred@fred.com" },
+        { nome: "Faber", email: "faber@fred.com" },
+        { nome: "Fabricio", email: "fabricio@fred.com" },
+        { nome: "Billy", email: "billy@fred.com" },
+      ]
+      const lista = document.getElementById("lista")
+      for (let i = 0; i < pessoa.length; i++) {
+        lista.innerHTML =
+          lista.innerHTML + `<li>${pessoa[i].nome}: ${pessoa[i].email}</li>`
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Função Área do Triângulo</title>
+    <style>
+      label,
+      input,
+      button {
+        display: block;
+        margin-bottom: 12px;
+      }
+      button {
+        width: 180px;
+        padding: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Função Área do Triângulo</h1>
+    <label
+      >Número 1:
+      <input type="number" id="firstNumber" placeholder="Ex: 12" value="2" />
+    </label>
+    <label
+      >Número 2:
+      <input type="number" id="secondNumber" placeholder="Ex: 10" value="3" />
+    </label>
+    <button onclick="somaValores()">Calcular</button>
+    <p id="output"></p>
+
+    <script>
+      function isPair(num) {
+        if (num % 2 === 0) {
+          return true
+        } else {
+          return false
+        }
+      }
+
+      alert(isPair(20))
+    </script>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arrays</title>
+  </head>
+  <body>
+    <h1>Arrays</h1>
+
+    <script>
+      const numbers = [
+        4,
+        83,
+        "texto",
+        17,
+        44,
+        "palavra",
+        63,
+        "caracteres",
+        192,
+        true,
+        3,
+        45,
+      ];
+      let soma = 0;
+      for (let i = 0; i < numbers.length; i++) {
+        if (typeof numbers[i] === "number") {
+          soma = soma + numbers[i];
+        } else {
+          console.log(`Ignorados: ${numbers[i]}`);
+          continue;
+        }
+      }
+      console.log(soma);
+    </script>
+  </body>
+</html>

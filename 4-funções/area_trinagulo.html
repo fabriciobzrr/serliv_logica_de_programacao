@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Função Área do Triângulo</title>
+    <style>
+      label,
+      input,
+      button {
+        display: block;
+        margin-bottom: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Função Área do Triângulo</h1>
+    <label
+      >Base
+      <input type="number" id="base" />
+    </label>
+    <label
+      >Altura
+      <input type="number" id="heigth" />
+    </label>
+    <button onclick="calcArea()">Calcular</button>
+    <p id="output"></p>
+
+    <script>
+      const base = document.getElementById("base")
+      const heigth = document.getElementById("heigth")
+      const output = document.getElementById("output")
+
+      function calcArea() {
+        let baseValue = Number(base.value)
+        let heigthValue = Number(heigth.value)
+        let area = (baseValue * heigthValue) / 2
+        output.innerHTML = `${area}`
+      }
+    </script>
+  </body>
+</html>

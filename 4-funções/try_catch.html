@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Try Catch</title>
+  </head>
+  <body>
+    <h1>Tratamento de erros com Try Catch</h1>
+
+    <div id="saida"></div>
+
+    <script src="area.js"></script>
+
+    <script>
+      try {
+        let areaRet = calcAreaRetangulo(4, 12)
+        console.log(`Area do retângulo: ${areaRet}`)
+      } catch (error) {
+        alert("Erro: " + error.message)
+      }
+
+      try {
+        let areaTri = calcAreaTriangulo(3, 3)
+        console.log(`Area do triângulo: ${areaTri}`)
+      } catch (error) {
+        alert("Erro: " + error.message)
+      }
+
+      try {
+        let areaCirc = calcAreaCircle(6)
+        console.log(`Area do círculo: ${areaCirc}`)
+      } catch (error) {
+        console.log(`Erro: ${error.message}`)
+      }
+
+      alert("Finalizou")
+    </script>
+  </body>
+</html>

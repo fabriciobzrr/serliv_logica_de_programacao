@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Arrays</h1>
+
+    <script>
+      const numbers = [2, 4, 6, 8, 10, 12, 14, 16, 18, 20];
+      const numberss = [];
+      for (let i = 0; i < numbers.length; i++) {
+        let number = numbers[i] * 2;
+        numberss.unshift(number);
+      }
+      console.log(numberss);
+    </script>
+  </body>
+</html>

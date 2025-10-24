@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      table {
+        border-collapse: collapse;
+      }
+      table,
+      th,
+      td {
+        border: 1px solid #000;
+      }
+
+      th,
+      td {
+        padding: 10px;
+      }
+
+      tbody tr td {
+        text-align: left;
+      }
+    </style>
+    <title>Produtos</title>
+  </head>
+  <body>
+    <h1>Tabela de Produtos</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>Produto</th>
+          <th>Preço</th>
+          <th>Quantidade em estoque</th>
+        </tr>
+      </thead>
+      <tbody id="tabela">
+        <tr>
+          <td>Teclado</td>
+          <td>R$ 200,00</td>
+          <td>12</td>
+        </tr>
+      </tbody>
+    </table>
+    <script>
+      const produtos = [
+        { nome: "Teclado", preco: 200, quantidade: 12 },
+        { nome: "Mouse", preco: 1200, quantidade: 32 },
+        { nome: "Headset", preco: 329, quantidade: 8 },
+        { nome: "SSD", preco: 150, quantidade: 20 },
+        { nome: "Mousepad", preco: 89, quantidade: 3 },
+        { nome: "Mesa Digitalizadora", preco: 220, quantidade: 11 },
+      ]
+
+      const tabela = document.querySelector("#tabela")
+
+      for (let i = 0; i < produtos.length; i++) {
+        tabela.innerHTML =
+          tabela.innerHTML +
+          `<tr>
+          <td>${produtos[i].nome}</td>
+          <td>R$ ${produtos[i].preco.toFixed(2)}</td>
+          <td>${produtos[i].quantidade}</td>
+        </tr>`
+      }
+    </script>
+  </body>
+</html>

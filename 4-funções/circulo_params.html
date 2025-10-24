@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Função Área do Triângulo</title>
+    <style>
+      label,
+      input,
+      button {
+        display: block;
+        margin-bottom: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Função Área do Triângulo</h1>
+    <label59
+      >Pi (π)
+      <input type="number" id="numPi" value="3.14159265359" disabled />
+    </label59>
+    <label
+      >Raio
+      <input type="number" id="numRadius" placeholder="Ex: 10" />
+    </label>
+    <button onclick="calcAreaPrompt()">Calcular</button>
+    <button onclick="calcAreaInput()">Calcular</button>
+    <p id="output"></p>
+
+    <script>
+      const numRadius = document.getElementById("numRadius")
+      const output = document.getElementById("output")
+
+      function calcAreaPrompt() {
+        let numRadiusValue = Number(prompt("Digite o raio: "))
+        calcArea(numRadiusValue)
+      }
+
+      function calcAreaInput() {
+        let numRadiusValue = Number(numRadius.value)
+        calcArea(numRadiusValue)
+      }
+
+      function calcArea(raio) {
+        let area = Math.PI * raio ** 2
+        output.innerHTML = `≈ ${area}`
+      }
+    </script>
+  </body>
+</html>

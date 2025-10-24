@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media dos Alunos</title>
+  </head>
+  <body>
+    <h2>Média dos Alunos</h2>
+    <ul id="alunosLista">
+      <li>Fabricio, média: 5</li>
+      <li>Fernando, média: 6</li>
+    </ul>
+    <script>
+      const alunos = [
+        { nome: "Ravy", notas: [4, 6, 8, 10] },
+        { nome: "José", notas: [8, 2, 5, 1] },
+      ]
+
+      const alunosLista = document.getElementById("alunosLista")
+      let text = ``
+
+      for (let i = 0; i < alunos.length; i++) {
+        text += `<li>${alunos[i].nome}, média: `
+        let result = 0
+        for (let j = 0; j < alunos[i].notas.length; j++) {
+          result += alunos[i].notas[j]
+        }
+        let media = result / alunos[i].notas.length
+        text += `${media.toFixed(1)}</li>`
+      }
+
+      alunosLista.innerHTML = text
+    </script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Funções</title>
+  </head>
+  <body>
+    <h1>Função</h1>
+
+    <input type="number" id="number" />
+
+    <button onclick="btnCalc()">Exibir</button>
+    <button onclick="btnClear()">Limpar</button>
+
+    <p id="text"></p>
+
+    <script>
+      const input = document.getElementById("number")
+      const finalText = document.getElementById("text")
+
+      function btnCalc() {
+        let result = ""
+        const inputValue = Number(input.value)
+
+        for (let i = 0; i <= 10; i++) {
+          result += `${inputValue} * ${i} = ${inputValue * i} <br><br>`
+        }
+
+        finalText.innerHTML = result
+        reload()
+      }
+
+      function reload() {
+        result = ""
+        input.value = ""
+      }
+
+      function btnClear() {
+        finalText.innerHTML = ""
+      }
+    </script>
+  </body>
+</html>
